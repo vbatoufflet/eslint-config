@@ -7,6 +7,7 @@
 * Require `@eslint/compat` and `typescript-eslint` peers used by the package
   entry point
 * Restrict the TypeScript peer range to supported versions
+* Enforce property syntax for TypeScript function signatures
 
 ## 0.3.0 - 2026-07-18
 
