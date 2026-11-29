@@ -1,6 +1,7 @@
 # eslint-config
 
-This package provides a reusable ESLint configuration with JavaScript and TypeScript support.
+This package provides a reusable ESLint configuration with JavaScript and
+TypeScript support.
 
 ## Usage
 
@@ -45,4 +46,3 @@ This code is licensed and distributed under the term of the [MIT][0] license.
 
 [0]: https://github.com/vbatoufflet/eslint-config/blob/master/CHANGELOG.md
 [1]: https://www.npmjs.com/package/@batou.dev/eslint-config
-[2]: https://opensource.org/licenses/MIT

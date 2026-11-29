@@ -83,7 +83,8 @@ export const javascript: TSESLint.FlatConfig.ConfigArray = [
       ],
       "@stylistic/operator-linebreak": [
         "error",
-        "after", {
+        "after",
+        {
           overrides: {
             "?": "before",
             ":": "before",
