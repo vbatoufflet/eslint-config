@@ -3,6 +3,7 @@
 ## Unreleased
 
 * Add support for ESLint Stylistic 6
+* Replace deprecated core `max-len` with `@stylistic/max-len`
 * Require `@eslint/compat` and `typescript-eslint` peers used by the package
   entry point
 * Restrict the TypeScript peer range to supported versions

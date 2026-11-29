@@ -10,12 +10,6 @@ export const javascript: TSESLint.FlatConfig.ConfigArray = [
       "curly": ["error", "all"],
       "default-case-last": "error",
       "eqeqeq": ["error", "always"],
-      "max-len": [
-        "error",
-        {
-          code: 110,
-        },
-      ],
       "new-cap": "error",
       "no-console": process.env.NODE_ENV === "production" ? "error" : "off",
       "no-duplicate-imports": [
@@ -67,6 +61,12 @@ export const javascript: TSESLint.FlatConfig.ConfigArray = [
       "@stylistic/brace-style": [
         "error",
         "1tbs",
+      ],
+      "@stylistic/max-len": [
+        "error",
+        {
+          code: 110,
+        },
       ],
       "@stylistic/member-delimiter-style": [
         "error",
