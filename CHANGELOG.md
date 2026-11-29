@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+* Add support for ESLint Stylistic 6
+
 ## 0.3.0 - 2026-07-18
 
 * Enforce inline type imports with `@typescript-eslint/consistent-type-imports`
