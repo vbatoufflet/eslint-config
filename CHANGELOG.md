@@ -3,6 +3,8 @@
 ## Unreleased
 
 * Add support for ESLint Stylistic 6
+* Require `@eslint/compat` and `typescript-eslint` peers used by the package
+  entry point
 
 ## 0.3.0 - 2026-07-18
 

@@ -58,7 +58,7 @@
   },
   "peerDependenciesMeta": {
     "@eslint/compat": {
-      "optional": true
+      "optional": false
     },
     "@eslint/js": {
       "optional": false
@@ -76,7 +76,7 @@
       "optional": true
     },
     "typescript-eslint": {
-      "optional": true
+      "optional": false
     }
   }
 }
