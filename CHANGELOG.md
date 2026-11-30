@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 - 2026-11-30
 
 * Add support for ESLint Stylistic 6
 * Replace deprecated core `max-len` with `@stylistic/max-len`
