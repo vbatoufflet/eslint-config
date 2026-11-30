@@ -8,6 +8,7 @@
   entry point
 * Restrict the TypeScript peer range to supported versions
 * Enforce property syntax for TypeScript function signatures
+* Fix exported config typings for ESLint 10
 
 ## 0.3.0 - 2026-07-18
 

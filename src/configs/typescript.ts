@@ -1,7 +1,8 @@
-import type { TSESLint } from "@typescript-eslint/utils";
 import ts from "typescript-eslint";
 
-const commonRules: TSESLint.FlatConfig.ConfigArray = [
+type ConfigArray = typeof ts.configs.recommended;
+
+const commonRules: ConfigArray = [
   {
     rules: {
       "@typescript-eslint/consistent-type-imports": [
@@ -45,13 +46,13 @@ const commonRules: TSESLint.FlatConfig.ConfigArray = [
   },
 ];
 
-export const typescript: TSESLint.FlatConfig.ConfigArray = [
+export const typescript: ConfigArray = [
   ...ts.configs.recommended,
   ...ts.configs.stylistic,
   ...commonRules,
 ];
 
-export const typescriptTypeChecked: TSESLint.FlatConfig.ConfigArray = [
+export const typescriptTypeChecked: ConfigArray = [
   ...ts.configs.recommendedTypeChecked,
   ...ts.configs.stylisticTypeChecked,
   ...commonRules,

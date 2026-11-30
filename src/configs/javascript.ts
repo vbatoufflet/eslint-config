@@ -1,9 +1,11 @@
 import js from "@eslint/js";
 import stylistic from "@stylistic/eslint-plugin";
-import type { TSESLint } from "@typescript-eslint/utils";
 import perfectionist from "eslint-plugin-perfectionist";
+import { type configs as tsConfigs } from "typescript-eslint";
 
-export const javascript: TSESLint.FlatConfig.ConfigArray = [
+type ConfigArray = typeof tsConfigs.recommended;
+
+export const javascript: ConfigArray = [
   js.configs.recommended,
   {
     rules: {
